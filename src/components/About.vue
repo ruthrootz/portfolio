@@ -4,7 +4,7 @@
             <p>
                 code person. book person. always learning person.
             </p>
-            <p class="bio__section-text">I'm a full-stack software engineer with experience in AWS, Azure, .NET Core, Node.js, and Vue.js. I work at <a href="https://www.getrhyme.com/" target="_blank">Rhyme</a>, where we're on a mission to completely automate the prior authorization process.</p>
+            <p class="bio__section-text">I'm a full-stack software engineer with experience in .NET, AWS, Azure, Terraform, Kubernetes, Temporal, TypeScript, and React. I work at <a href="https://www.getrhyme.com/" target="_blank">Rhyme</a>, where we're eliminating prior authorization through automation, observation and gold carding.</p>
             <ul>
                 <li>
                     <a href="mailto:rutholdja@icloud.com">
